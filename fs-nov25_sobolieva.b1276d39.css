@@ -1,0 +1,110 @@
+html {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+.people {
+  grid-template-columns: repeat(2, 200px);
+  justify-content: center;
+  gap: 40px 30px;
+  padding: 30px 35px;
+  display: grid;
+}
+
+@media (width >= 1000px) {
+  .people {
+    grid-template-columns: repeat(4, 200px);
+    padding: 30px 55px;
+  }
+}
+
+.container {
+  position: relative;
+}
+
+.person {
+  transform-origin: 50% 115px;
+  border-radius: 10px;
+  transition: transform 1s;
+}
+
+.person:hover {
+  z-index: 1;
+  background-color: #eee;
+  padding: 10px 10px 16px;
+  position: absolute;
+  transform: scale(1.2);
+}
+
+.person__image {
+  border-radius: 50%;
+  width: 100%;
+  transition: border-radius 1s;
+  display: block;
+}
+
+.person__photo {
+  position: relative;
+}
+
+.person:hover .person__image {
+  border-radius: 25%;
+}
+
+.person__rank {
+  text-align: center;
+  color: #8b0000;
+  background-color: #fff;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 32px;
+  position: absolute;
+  top: calc(50% - 16px);
+  right: 10px;
+}
+
+.person__details {
+  text-align: center;
+  margin-top: 8px;
+}
+
+.person__name {
+  text-align: center;
+  color: #2f4f4f;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 23px;
+}
+
+.person__extra {
+  text-align: center;
+  margin-top: 9px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 21px;
+  display: none;
+}
+
+.person:hover .person__extra {
+  display: block;
+}
+
+.person__sport:after {
+  content: ",";
+}
+
+.person__sport:before {
+  content: "$";
+}
+
+.person__pay:after {
+  content: "M";
+}
+/*# sourceMappingURL=fs-nov25_sobolieva.b1276d39.css.map */
