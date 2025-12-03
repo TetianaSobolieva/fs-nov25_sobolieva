@@ -1,1 +1,115 @@
+html {
+  font-family: Arial, Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.people {
+  display: grid;
+  grid-template-columns: repeat(2, 200px);
+  gap: 40px 30px;
+  justify-content: center;
+  padding: 30px 35px;
+
+
+  @media (min-width: 1000px) {
+    grid-template-columns: repeat(4, 200px);
+    padding: 30px 55px;
+  }
+}
+
+.container {
+  position: relative;
+}
+
+.person {
+  border-radius: 10px;
+
+  transition: transform 1s;
+  transform-origin: center 115px;
+}
+
+.person:hover {
+  position: absolute;
+  padding: 10px 10px 16px;
+  background-color: #EEEEEE;
+  transform: scale(1.2);
+  z-index: 1;
+}
+
+.person__image {
+  display: block;
+  width: 100%;
+  border-radius: 50%;
+  
+  transition: border-radius 1s;
+}
+
+.person__photo {
+  position: relative;
+}
+
+.person:hover .person__image {
+  border-radius: 25%;
+}
+
+.person__rank {
+  position: absolute;
+  right: 10px;
+  top: calc(50% - 16px);
+  width: 32px;
+  height: 32px;
+
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 32px;
+  text-align: center;
+  color: #8B0000;  
+
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+.person__details {
+  margin-top: 8px;
+  text-align: center;
+}
+
+.person__name {
+  font-size: 20px;
+  font-weight: 700;  
+  line-height: 23px;
+  text-align: center;
+  color: #2F4F4F;
+}
+
+.person__extra {
+  display: none;
+
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 21px;
+  text-align: center;
+
+  margin-top: 9px;
+}
+
+.person:hover .person__extra {
+  display: block;
+}
+
+.person__sport::after {
+  content: ',';
+}
+
+.person__sport::before {
+  content: '$';
+}
+
+.person__pay::after {
+  content: "M";
+}
 
